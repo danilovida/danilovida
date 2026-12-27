@@ -54,6 +54,12 @@ flowchart LR
     K --> M[Dashboards & Operations]
 ```
 
+### SOC CORE AGENT
+
+**SOC CORE AGENT** is a specialized cybersecurity AI agent focused on evidence-based analysis, continuous operational learning, automated performance evaluation and controlled autonomy.
+
+Technical implementation details remain private. [Explore SOC CORE](https://github.com/danilovida/SOC-CORE#soc-core-agent--agentic-cybersecurity-ai).
+
 ### Design Principles
 
 - **Infrastructure agnostic** — designed for heterogeneous environments.
